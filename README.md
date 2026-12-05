@@ -54,6 +54,9 @@ College-Enquiry-Chatbot/
 └── AI Chatbot for college enquiry (1).html
 ```
 
+<img width="815" height="474" alt="Screenshot 2026-12-05 235527" src="https://github.com/user-attachments/assets/efad5010-7e51-4a29-8dd8-0b1262df3832" />
+<img width="959" height="497" alt="Screenshot 2026-12-05 235218" src="https://github.com/user-attachments/assets/73663b7f-601b-48f7-a737-4c4a33000cb8" />
+<img width="956" height="524" alt="Screenshot 2026-12-05 235127" src="https://github.com/user-attachments/assets/ed83c811-ce2e-45bd-864b-24dec8c3079c" />
 ## ⚙️ HOW TO RUN THE PROJECT
 
 1. Download the project HTML file.
